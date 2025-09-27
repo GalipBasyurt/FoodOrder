@@ -1,0 +1,25 @@
+import 'package:food_order/screens/main_theme/common/assets/chatting_theme_font.dart';
+import 'package:food_order/screens/main_theme/common/assets/gif_assets.dart';
+import 'package:food_order/screens/main_theme/common/assets/image_assets.dart';
+import 'package:food_order/screens/main_theme/common/assets/svg_assets.dart';
+export 'package:food_order/screens/main_theme/common/assets/index.dart';
+
+AppkartMainImageAssets appkartMainImageAssets = AppkartMainImageAssets();
+AppkartMainSvgAssets appkartMainSvgAssets = AppkartMainSvgAssets();
+AppkartMainGifAssets appkartMainGifAssets = AppkartMainGifAssets();
+ChattingThemeFont chattingFont = ChattingThemeFont();
+HotelImageAssets hotelImageAssets = HotelImageAssets();
+ECommerceSvgAssets eCommerceSvgAssets = ECommerceSvgAssets();
+HotelSvgAssets hotelSvgAssets = HotelSvgAssets();
+HotelGifAssets hotelGifAssets = HotelGifAssets();
+HotelThemeFont hotelFont = HotelThemeFont();
+HotelArray hotelArray = HotelArray();
+GroceryImageAssets groceryImageAssets = GroceryImageAssets();
+LearningThemeFont learningFont = LearningThemeFont();
+SalonImageAssets salonImageAssets = SalonImageAssets();
+LearningImageAssets learningImageAssets = LearningImageAssets();
+PlantImageAssets plantImageAssets = PlantImageAssets();
+GroceryThemeFont groceryFont = GroceryThemeFont();
+PlantArray plantArray = PlantArray();
+PlantThemeFont plantFont = PlantThemeFont();
+ECommerceGifAssets eCommerceGifAssets = ECommerceGifAssets();

@@ -1,0 +1,20 @@
+import 'package:bloc/bloc.dart';
+import 'package:equatable/equatable.dart';
+
+part 'password_visibility_event.dart';
+part 'password_visibility_state.dart';
+
+class PasswordVisibilityBloc
+    extends Bloc<PasswordVisibilityEvent, PasswordVisibilityState> {
+  PasswordVisibilityBloc()
+      : super(
+            PasswordVisibilityState(isObscured: true, confirmObscured: true)) {
+    on<ShowPassword>((event, emit) {
+      if (event.field == "password") {
+        emit(state.copyWith(isObscured: !state.isObscured));
+      } else if (event.field == "confirm") {
+        emit(state.copyWith(confirmObscured: !state.confirmObscured));
+      }
+    });
+  }
+}
