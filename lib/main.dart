@@ -1,6 +1,7 @@
 import 'dart:developer';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:food_order/bloc/food_order_bloc/emoji_bloc/emojibloc_bloc.dart';
 import 'package:food_order/common/languages/language_helper.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'config.dart';
@@ -62,6 +63,7 @@ class MyApp extends StatelessWidget {
             BlocProvider(create: (_) => FoodRestaurantsDetailsBloc()),
             BlocProvider(create: (_) => OtherSettingBloc()),
             BlocProvider(create: (_) => MainDashboardBloc()),
+            BlocProvider(create: (_) => EmojiblocBloc()),
           ],
           child: BlocBuilder<ThemeServiceBloc, ThemeServiceState>(
             builder: (context, themeState) {
